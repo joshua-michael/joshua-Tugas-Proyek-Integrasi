@@ -1,0 +1,17 @@
+--- SETUP DATA KAMAR ---
+Berhasil menambahkan stok Kamar Deluxe Sea View: 10 unit.
+Gagal update stok Kamar Standard Superior! Stok tidak boleh negatif (-5).
+Berhasil menambahkan stok Kamar Standard Superior: 20 unit.
+
+--- STRUK PEMESANAN ---
+1. [DELUXE] Kamar Deluxe Sea View | Fasilitas: Private Pool
+Harga Dasar/Malam: Rp 1,500,000 | Pajak(10%): Rp 150,000
+Menginap: 2 malam | Subtotal: Rp 3,300,000
+
+2. [STANDARD] Kamar Standard Superior | Kapasitas: 2 Orang
+Harga Dasar/Malam: Rp 500,000 | Pajak(5%): Rp 25,000
+Menginap: 1 malam | Subtotal: Rp 525,000
+
+----------------------------------------
+TOTAL TAGIHAN: Rp 3,825,000
+----------------------------------------
